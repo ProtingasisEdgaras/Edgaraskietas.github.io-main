@@ -25,7 +25,8 @@
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
+   <!--<link href="assets/css/main.css" rel="stylesheet">-->
+  <link href="assets/css/custom.css" rel="stylesheet">
 
   <!-- =======================================================
   * Template Name: FolioOne
@@ -35,7 +36,33 @@
   * License: https://bootstrapmade.com/license/
   ======================================================== -->
 </head>
+<style>
+  ol.hierarchinis,
+  ol.hierarchinis ol {
+    counter-reset: item;
+    list-style: none;
+  }
 
+  ol.hierarchinis {
+    padding-left: 0;
+  }
+
+  ol.hierarchinis ol {
+    padding-left: 1.5rem;
+    margin-top: 0.25rem;
+    margin-bottom: 0.5rem;
+  }
+
+  ol.hierarchinis li {
+    counter-increment: item;
+    margin-bottom: 0.2rem;
+  }
+
+  ol.hierarchinis li::before {
+    content: counters(item, ".") ". ";
+    font-weight: 600;
+  }
+</style>
 <body class="services-page">
 
   <header id="header" class="header d-flex align-items-center light-background sticky-top">
@@ -54,6 +81,7 @@
           <li><a href="services.html" class="active">Paslaugos</a></li>
           <li><a href="portfolio.html">kūryba</a></li>
           <li><a href="contact.html">Kontaktai</a></li>
+          <li><a href="#kompetencijos">Kompetencijos</a></li>
         </ul>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
@@ -69,13 +97,12 @@
   </header>
 
   <main class="main">
-
     <!-- Services Section -->
     <section id="services" class="services section">
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-        <h2>Services</h2>
+        <h2>Paslaugytės</h2>
       </div><!-- End Section Title -->
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
@@ -180,6 +207,81 @@
     </table>
   </div>
 </div>
+<div class="container mt-5">
+  <div class="row gy-4">
+<div class="container mt-5">
+  <div class="row gy-4">
+    <!-- Nenumeruotas sąrašas su įdėtiniais sąrašais (technologijos ir įrankiai) -->
+<ol class="hierarchinis">
+  <li>
+    Reikalavimų analizė ir komponentų parinkimas
+    <ol>
+      <li>Techninės užduoties ir maitinimo poreikių įvertinimas</li>
+      <li>Elektronikos komponentų ir jungčių parinkimas</li>
+      <li>Komponentų sąrašo sudarymas</li>
+    </ol>
+  </li>
+  <li>
+    Projektavimas KiCad programoje
+    <ol>
+      <li>Elektrinės principinės schemos braižymas</li>
+      <li>Komponentų išdėstymas ir takelių vedžiojimas plokštėje</li>
+      <li>Klaidų patikra</li>
+    </ol>
+  </li>
+  <li>
+    PCB gamyba
+    <ol>
+      <li>Gamybinių failų eksportavimas</li>
+      <li>Plokštės sluoksnių, storio ir paviršiaus dangos parinkimas</li>
+      <li>Plokštės gamyba fabrike</li>
+      <li>Komponentų surinkimas ir litavimas</li>
+    </ol>
+  </li>
+  <li>
+    Testavimas ir validacija
+    <ol>
+      <li>Vizuali patikra ir trumpojo jungimo testas multimetru</li>
+      <li>Įtampos ir signalų tikrinimas osciloskopu</li>
+      <li>Galutinė plokštės veikimo validacija pagal reikalavimus</li>
+    </ol>
+  </li>
+</ol>
+<!-- Papildoma užduotis: Medijos įrašai (vienoje eilėje) -->
+    <div class="container mt-5">
+      <h3 class="mb-4">Medijos įrašai</h3>
+
+      <div class="row gy-4 align-items-start">
+        <!-- 1. Vaizdo įrašas (<video>) -->
+        <div class="col-lg-4">
+          <h5 class="mb-3">Vaizdo įrašas</h5>
+          <video controls class="w-100 rounded">
+            <source src="assets/media/video.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        <!-- 2. Garso įrašas (<audio>) -->
+        <div class="col-lg-4">
+          <h5 class="mb-3">Garso įrašas</h5>
+          <audio controls class="w-100">
+            <source src="assets/media/audio.mp3" type="audio/mpeg">
+          </audio>
+        </div>
+
+        <!-- 3. YouTube įrašas (<iframe>) -->
+        <div class="col-lg-4">
+          <h5 class="mb-3">YouTube vaizdo įrašas</h5>
+          <div class="ratio ratio-16x9">
+            <iframe
+              src="https://www.youtube.com/embed/pLghKsFkicY?t=4523s"
+              title="YouTube video player"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
     </section><!-- /Services Section -->
 
   </main>
